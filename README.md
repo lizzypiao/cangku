@@ -2,6 +2,13 @@
 
 这是一套**完全不需要 AI 大模型、不花 API 月租、纯靠简单中文指令记账**的轻量级仓库出入库 + 销售合同 + 编号式成本核算 + 财务收款开票系统。每次记账自动把数据同步整理成**人类直接打开就能看的 Excel 表格和 PDF 合同文件夹**。
 
+## 一键下载开箱即用包（新手推荐）
+
+不会用 Git 也没关系，直接下载打包好的完整压缩包，解压后双击即可运行：
+
+- **GitHub 官方 Release 直链（V2.4 现代界面版）**：[下载 wecom-simple-erp-clean-release.zip](https://github.com/lizzypiao/cangku/releases/download/v2.4/wecom-simple-erp-clean-release.zip)（查看全部版本：[Releases 页面](https://github.com/lizzypiao/cangku/releases/tag/v2.4)）
+- **百度网盘国内备用通道（免翻墙，整个文件夹持续更新）**：[点此打开百度网盘](https://pan.baidu.com/s/1geztI0gIue2Cbfoi0809nw?pwd=veeg)（提取码：`veeg`）
+
 ## 核心特点
 
 1. **一份文件一次性初始化（候选核验保护，缺项不卡人）**：
