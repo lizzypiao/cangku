@@ -1,0 +1,13 @@
+# 忽略用户自己的真实业务账本数据、自定义存储位置指针、独立虚拟环境与发布构建产物
+公司账本数据/
+.erp_storage_path.json
+.venv/
+dist/
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.env
